@@ -179,11 +179,7 @@ apache-airflow-task-sdk = false
 apache-airflow-task-sdk-integration-tests = false
 gremlinpython = "2026-12-01T00:00:00Z"
 pip = false
-<<<<<<< HEAD
-=======
-pypdf = "2026-10-29T00:00:00Z"
 ty = false
->>>>>>> d8f44f2dff (Introduce TY to the airflow monorepo)
 uv = false
 
 [manifest]
@@ -1630,7 +1626,6 @@ ci-image = [
     { name = "apache-airflow-task-sdk", extra = ["all"] },
     { name = "apache-airflow-task-sdk-integration-tests" },
     { name = "plyvel" },
-    { name = "ty" },
 ]
 dev = [
     { name = "apache-airflow", extra = ["all"] },
@@ -1659,7 +1654,6 @@ dev = [
     { name = "apache-airflow-shared-timezones" },
     { name = "apache-airflow-task-sdk", extra = ["all"] },
     { name = "apache-airflow-task-sdk-integration-tests" },
-    { name = "ty" },
 ]
 docs = [
     { name = "apache-airflow-devel-common", extra = ["docs"] },
@@ -1955,7 +1949,6 @@ ci-image = [
     { name = "apache-airflow-task-sdk", extras = ["all"], editable = "task-sdk" },
     { name = "apache-airflow-task-sdk-integration-tests", editable = "task-sdk-integration-tests" },
     { name = "plyvel", specifier = ">=1.5.1" },
-    { name = "ty", specifier = ">=0.0.114" },
 ]
 dev = [
     { name = "apache-airflow", extras = ["all"], editable = "." },
@@ -1984,7 +1977,6 @@ dev = [
     { name = "apache-airflow-shared-timezones", editable = "shared/timezones" },
     { name = "apache-airflow-task-sdk", extras = ["all"], editable = "task-sdk" },
     { name = "apache-airflow-task-sdk-integration-tests", editable = "task-sdk-integration-tests" },
-    { name = "ty", specifier = ">=0.0.114" },
 ]
 docs = [{ name = "apache-airflow-devel-common", extras = ["docs"], editable = "devel-common" }]
 docs-gen = [{ name = "apache-airflow-devel-common", extras = ["docs-gen"], editable = "devel-common" }]
